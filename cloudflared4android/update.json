@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.0",
-  "versionCode": 20261116,
+  "version": "2026.11.1",
+  "versionCode": 20261123,
   "zipUrl": "https://raw.githubusercontent.com/wx-11/repo/main/cloudflared4android/cloudflared4android.zip",
   "changelog": "https://github.com/wx-11/repo/commits/main/cloudflared4android"
 }
